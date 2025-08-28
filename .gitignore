@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+# VS Code settings
+.vscode/
+
+# Mac OS
+.DS_Store
+
+# Environment variables
+.env
+
+# Settings and config
+settings.json
+
+# Ignore secret files
+secrets.json
+
