@@ -8,7 +8,7 @@ def register_routes(app):
     @app.route("/")
     def home():
         content = """
-        <h1>Split expenses. <span style="color: #888;">Stay friends.</span></h1>
+        <h1>Split expenses. <span style="color: #888;">Save money together.</span></h1>
         <p>The simplest way to track and settle group expenses.</p>
         <a href="/dashboard" class="btn">Get Started</a>
         """
@@ -210,3 +210,4 @@ def register_routes(app):
         settlements = calculate_settlements(group)
         db.settlements[group_id] = settlements
         return redirect(url_for('group_detail', group_id=group_id))
+
